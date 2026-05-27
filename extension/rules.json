@@ -5,11 +5,27 @@
     "action": {
       "type": "modifyHeaders",
       "responseHeaders": [
-        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" }
+        { "header": "Access-Control-Allow-Origin",  "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, OPTIONS" }
       ]
     },
     "condition": {
       "urlFilter": "||lumendatabase.org/",
+      "resourceTypes": ["xmlhttprequest", "sub_frame", "main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin",  "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, OPTIONS" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||chillingeffects.org/",
       "resourceTypes": ["xmlhttprequest", "sub_frame", "main_frame"]
     }
   }

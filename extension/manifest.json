@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Google Unlocked",
-  "version": "2.0",
+  "version": "2.1",
   "description": "Google Unlocked unlocks hidden google search results.",
   "homepage_url": "http://ibit.ws/post/google-unlocked/",
   "icons": {
@@ -20,6 +20,9 @@
   ],
   "host_permissions": [
     "*://lumendatabase.org/*",
+    "*://*.lumendatabase.org/*",
+    "*://chillingeffects.org/*",
+    "*://*.chillingeffects.org/*",
     "*://www.google.com/*",
     "*://www.google.ad/*",
     "*://www.google.ae/*",
